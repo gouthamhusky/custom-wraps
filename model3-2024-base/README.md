@@ -8,6 +8,13 @@ Download the template below and customize it with your own design. For complete 
 
 [Download Template](template.png)
 
+## Custom Wraps
+
+<p>
+<a href="custom/Lightning_McQueen_Gold.png"><img src="custom/Lightning_McQueen_Gold.png" width="150"/></a>
+<a href="custom/Lightning_McQueen_Clean.png"><img src="custom/Lightning_McQueen_Clean.png" width="150"/></a>
+</p>
+
 ## Examples
 
 <p>
